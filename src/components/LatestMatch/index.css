@@ -1,0 +1,32 @@
+.latest-match-container {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.match-info {
+  flex: 1;
+}
+
+.logo-container {
+  flex: 0 0 150px;
+  text-align: center;
+}
+
+.competing-logo {
+  height: 120px;
+  width: auto;
+}
+
+.extra-info {
+  flex: 1;
+  text-align: right;
+}
+
+.latest-match-container p {
+  margin: 6px 0;
+}
